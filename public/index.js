@@ -1,5 +1,3 @@
-//make api call to get bookmarks and display them on the page
-
 const bookmarkForm = document.getElementById("bookmark-form");
 const bookmarkDiv = document.getElementById("bookmarks");
 

@@ -84,5 +84,5 @@ app.put("/api/bookmarks/:id", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Server is live at http://localhost:${PORT}`);
+  console.log(`Server is ALIVE at http://localhost:${PORT}`);
 });
